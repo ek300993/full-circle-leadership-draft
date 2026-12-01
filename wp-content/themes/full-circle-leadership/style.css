@@ -839,6 +839,12 @@ header.wp-block-template-part { view-transition-name: fcl-header; }
    two edges. Hairlines divide the rows. The seven points of the diagnosis sit two to a row,
    numbered; the central claim has a prism bar down its left side. */
 .fcl-manifesto-band { position: relative; isolation: isolate; overflow: clip; padding-block: clamp(64px, 5.5vw, 88px) !important; background: radial-gradient(45% 40% at 100% 0%, color-mix(in srgb, var(--prism-cyan) 12%, transparent), transparent 70%), radial-gradient(40% 40% at 0% 100%, color-mix(in srgb, var(--prism-rose) 10%, transparent), transparent 70%), var(--mist-0); }
+/* Followed by a band on the plain page ground (the diagnosis on Services, above How we work):
+   the glows sit on a layer that fades out before the bottom edge, so the band dissolves into the
+   next one instead of stopping at a line, and the doubled padding between them is trimmed. */
+.fcl-manifesto-band.fcl-manifesto-band--fade { background: var(--mist-0); padding-block-end: var(--space-6) !important; }
+.fcl-manifesto-band--fade::before { content: ""; position: absolute; z-index: -1; inset: 0; background: radial-gradient(45% 40% at 100% 0%, color-mix(in srgb, var(--prism-cyan) 12%, transparent), transparent 70%), radial-gradient(45% 55% at 0% 72%, color-mix(in srgb, var(--prism-rose) 10%, transparent), transparent 70%); -webkit-mask-image: linear-gradient(180deg, #000 50%, transparent 100%); mask-image: linear-gradient(180deg, #000 50%, transparent 100%); pointer-events: none; }
+.fcl-manifesto-band--fade + .fcl-band { padding-block-start: var(--space-6) !important; }
 .fcl-manifesto-band > .fcl-mrow { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); align-items: start; gap: var(--space-5) var(--space-8); max-width: 72rem; margin: var(--space-7) auto 0 !important; padding-block-start: var(--space-6); }
 /* Row dividers, drawn out from the left as each row arrives. */
 .fcl-manifesto-band > .fcl-mrow:not(.fcl-mrow--first)::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--line); transform-origin: left; }
