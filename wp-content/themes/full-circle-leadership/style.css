@@ -867,6 +867,18 @@ header.wp-block-template-part { view-transition-name: fcl-header; }
 .fcl-diagnosis li { counter-increment: fcl-diagnosis; position: relative; display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: baseline; margin: 0; padding-block-start: var(--space-4); border-top: 1px solid var(--line); font-family: var(--font-serif); font-size: clamp(18px, 1.35vw, 20px); line-height: 1.42; color: var(--ink); }
 .fcl-diagnosis li::before { content: counter(fcl-diagnosis, decimal-leading-zero); font-family: var(--font-sans); font-size: clamp(26px, 2.2vw, 32px); font-weight: 300; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--ring-light); }
 .fcl-diagnosis li::after { content: ""; position: absolute; left: 0; top: -1px; width: 40px; height: 2px; border-radius: 1px; background: var(--prism-line); }
+/* Draft 7: the StoryBrand opening. The examples run as one numbered column; the plan and its two
+   actions follow the statement of why the practice was formed. */
+.fcl-mrow__label h2.fcl-mission__heading { font-size: clamp(28px, 2.6vw, 38px); line-height: 1.12; }
+.fcl-mission > * { margin: 0 !important; }
+.fcl-mission > * + * { margin-block-start: var(--space-6) !important; }
+.fcl-mission__lead { color: var(--ink); }
+.fcl-diagnosis.fcl-diagnosis--single { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; gap: var(--space-5); }
+.fcl-mission__plan { font-family: var(--font-serif); font-size: clamp(19px, 1.5vw, 21px); font-style: italic; line-height: 1.45; color: var(--ink-muted); padding-inline-start: var(--space-5); }
+.fcl-mrow > .fcl-mission__actions { padding-inline-start: var(--space-5); }
+@media (max-width: 781px) {
+	.fcl-mission__plan, .fcl-mrow > .fcl-mission__actions { padding-inline-start: 0; }
+}
 .fcl-manifesto-band__statement { position: relative; padding-inline-start: var(--space-5); font-family: var(--font-serif); font-size: clamp(21px, 1.9vw, 26px); line-height: 1.4; color: var(--ink); }
 .fcl-manifesto-band__statement::before { content: ""; position: absolute; left: 0; top: .25em; bottom: .25em; width: 3px; border-radius: 2px; background: linear-gradient(180deg, var(--prism-cyan), var(--prism-rose) 58%, var(--prism-gold)); }
 /* We believe: the two beliefs side by side in italics, a hairline between them. */
