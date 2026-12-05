@@ -1067,6 +1067,16 @@ header.wp-block-template-part { view-transition-name: fcl-header; }
 	.fcl-step::before { top: .35em; }
 }
 
+/* Road map (home, under the hero): the How-we-work path, led by a single verb per step
+   set large in the serif, its caption beneath. Hairlines above and below frame it as its own
+   strip: above, where the hero's mist gives way to the white page; below, before the mission. */
+.fcl-band.fcl-roadmap { padding-block: var(--space-6) calc(var(--space-6) + var(--space-3)); background: var(--mist-0); border-block: 1px solid var(--line); }
+@media (min-width: 782px) { .fcl-band.fcl-roadmap { padding-block: var(--space-6) calc(var(--space-7) + var(--space-2)); } }
+.fcl-roadmap .fcl-roadmap__steps { margin-block-start: var(--space-5) !important; }
+.fcl-roadmap__verb { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(30px, 2.8vw, 40px); line-height: 1.1; letter-spacing: -.01em; color: var(--ink); }
+.fcl-roadmap__caption { max-width: 22rem; color: var(--ink-muted); }
+.fcl-step > .fcl-roadmap__verb + * { margin-block-start: var(--space-3); }
+
 .fcl-lenses { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--space-6) var(--space-7); }
 .fcl-lenses > * { margin: 0 !important; }
 @media (min-width: 900px) { .fcl-lenses--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
