@@ -1067,11 +1067,12 @@ header.wp-block-template-part { view-transition-name: fcl-header; }
 	.fcl-step::before { top: .35em; }
 }
 
-/* Road map (home, under the hero): the How-we-work path, led by a single verb per step
-   set large in the serif, its caption beneath. Hairlines above and below frame it as its own
-   strip: above, where the hero's mist gives way to the white page; below, before the mission. */
+/* Road map (home, after "Complementarity is Part of our Method"): "Together with you we:" in the
+   serif, then the How-we-work path, led by a single verb per step set large in the serif, its
+   caption beneath. Hairlines above and below frame it as its own strip. */
 .fcl-band.fcl-roadmap { padding-block: var(--space-6) calc(var(--space-6) + var(--space-3)); background: var(--mist-0); border-block: 1px solid var(--line); }
 @media (min-width: 782px) { .fcl-band.fcl-roadmap { padding-block: var(--space-6) calc(var(--space-7) + var(--space-2)); } }
+.fcl-roadmap__intro { margin-block-start: var(--space-3); font-family: var(--font-serif); font-size: clamp(21px, 1.9vw, 26px); line-height: 1.3; color: var(--ink); }
 .fcl-roadmap .fcl-roadmap__steps { margin-block-start: var(--space-5) !important; }
 .fcl-roadmap__verb { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(30px, 2.8vw, 40px); line-height: 1.1; letter-spacing: -.01em; color: var(--ink); }
 .fcl-roadmap__caption { max-width: 22rem; color: var(--ink-muted); }
