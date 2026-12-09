@@ -894,6 +894,20 @@ header.wp-block-template-part { view-transition-name: fcl-header; }
 	.fcl-diagnosis.fcl-diagnosis--single { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
 	.fcl-diagnosis.fcl-diagnosis--single li { grid-template-columns: 2.8rem minmax(0, 1fr); font-size: clamp(17px, 4.6vw, 18px); }
 }
+/* Draft 10: Scope of Practice. Headed like the road map above it (the eyebrow), the three
+   balancing points beneath, then the book as manifesto in one line beside a small cover. */
+.fcl-scope > .fcl-eyebrow + .fcl-scope__points { max-width: 72rem; margin-block-start: var(--space-5) !important; }
+.fcl-scope > .fcl-scope__book { max-width: 72rem; display: flex; align-items: center; gap: var(--space-5); margin-block-start: var(--space-7) !important; padding-block-start: var(--space-6); border-top: 1px solid var(--line); }
+.fcl-scope__book > * { margin: 0 !important; }
+.fcl-scope__cover { flex: none; width: 64px; }
+.fcl-scope__cover img { display: block; width: 100%; height: auto; border-radius: 2px; box-shadow: 0 6px 14px -6px rgba(19, 30, 99, .45); transition: transform .25s ease; }
+.fcl-scope__cover a:hover img { transform: translateY(-2px); }
+.fcl-scope__read { font-family: var(--font-serif); font-size: clamp(21px, 1.9vw, 26px); line-height: 1.35; color: var(--ink); text-wrap: balance; }
+.fcl-scope__read a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+@media (max-width: 781px) {
+	.fcl-scope > .fcl-scope__book { gap: var(--space-4); margin-block-start: var(--space-6) !important; padding-block-start: var(--space-5); }
+	.fcl-scope__cover { width: 52px; }
+}
 .fcl-manifesto-band__statement { position: relative; padding-inline-start: var(--space-5); font-family: var(--font-serif); font-size: clamp(21px, 1.9vw, 26px); line-height: 1.4; color: var(--ink); }
 .fcl-manifesto-band__statement::before { content: ""; position: absolute; left: 0; top: .25em; bottom: .25em; width: 3px; border-radius: 2px; background: linear-gradient(180deg, var(--prism-cyan), var(--prism-rose) 58%, var(--prism-gold)); }
 /* We believe: the two beliefs side by side in italics, a hairline between them. */
